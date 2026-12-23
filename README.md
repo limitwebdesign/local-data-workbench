@@ -2,7 +2,7 @@
 
 **Compare JSON, inspect CSV and build Markdown tables in one offline HTML file.**
 
-[Download the project](https://github.com/limitwebdesign/local-data-workbench/archive/refs/heads/main.zip) · [Inspect the source](index.html) · [Report a problem](https://github.com/limitwebdesign/local-data-workbench/issues)
+[Download the project](https://github.com/viorelbrisc/local-data-workbench/archive/refs/heads/main.zip) · [Inspect the source](index.html) · [Report a problem](https://github.com/viorelbrisc/local-data-workbench/issues)
 
 ## Start in three steps
 
